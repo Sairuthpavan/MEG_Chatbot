@@ -15,7 +15,7 @@ from langchain_groq import ChatGroq
 # ======================
 # CONFIG
 # ======================
-GROQ_API_KEY = os.getenv("GROQ_API_KEY", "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")
+GROQ_API_KEY = os.getenv("GROQ_API_KEY", "API_KEY")
 PDF_FOLDER = "./pdfs"
 GROQ_MODEL = "compound-beta"
 EMBEDDING_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
