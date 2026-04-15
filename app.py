@@ -21,7 +21,7 @@ CHUNK_SIZE = 400
 CHUNK_OVERLAP = 50
 TOP_K = 2
 
-os.environ["GROQ_API_KEY"] = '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'
+os.environ["GROQ_API_KEY"] = 'API_KEY'
 
 
 # ======================
